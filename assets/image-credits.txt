@@ -1,0 +1,5 @@
+Banner institucional y hero: foto de médico, Unsplash source image photo-1612349317150-e413f6a5b16d.
+URL del recurso original: https://images.unsplash.com/photo-1612349317150-e413f6a5b16d
+Descargada en alta resolución y guardada como JPEG local optimizado para no depender de una imagen remota en tiempo de ejecución.
+
+assets/products/*.svg: ilustraciones vectoriales originales creadas para estas tarjetas de demostración.
